@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="StellaFrutta.Monitor.Api/StellaFrutta.Monitor.Api.csproj" />
+  <Project Path="StellaFrutta.Monitor.Domain/StellaFrutta.Monitor.Domain.csproj" />
+  <Project Path="StellaFrutta.Monitor.Infrastructure/StellaFrutta.Monitor.Infrastructure.csproj" />
+</Solution>
